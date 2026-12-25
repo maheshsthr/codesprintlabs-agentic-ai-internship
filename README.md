@@ -47,6 +47,10 @@ This repository contains my tasks, practical exercises, and final team project c
 - Created a Python script to send a prompt to an LLM.
 - Successfully received and displayed an AI-generated response.
 
+### Screenshot
+
+![Successful LLM API Response](screenshots/task1.png)
+
 ### Technologies Used
 
 - Python
