@@ -1,103 +1,20 @@
 # CodeSprint Labs – Agentic AI Engineering & Automation Internship
 
-This repository contains my task work and final project artifacts for the **Agentic AI Engineering Internship** at CodeSprint Labs. It is organised as a single internship workspace with a shared Python environment and shared environment configuration so tasks can be completed incrementally.
+This repository contains my practical assignments and project work completed during the **Agentic AI Engineering & Automation Internship** at CodeSprint Labs.
 
-## Internship overview
+## Internship Overview
 
 - **Organization:** CodeSprint Labs
 - **Role:** Agentic AI Engineering Intern
 - **Duration:** 120 Hours
 - **Period:** December 2026 – March 2027
 
-## Repository structure
-
-```text
-codesprintlabs-agentic-ai-internship/
-├── .venv/                         # Shared local Python environment (not committed)
-├── .env                           # Shared local API credentials (not committed)
-├── .env.example                   # Placeholder environment template
-├── .gitignore
-├── requirements.txt               # Shared Python dependencies
-├── README.md
-├── screenshots/                   # Evidence/screenshots (e.g., Task 1)
-│   └── task1.png
-├── task1-py-setup-llm-call/       # Task 1 (completed/submitted)
-│   ├── .venv/                     # Original Task 1 local venv (kept; not committed)
-│   ├── main.py
-│   └── requirements.txt
-└── task2-prompt-engineering/      # Task 2 (in progress)
-    ├── README.md
-    ├── prompt_v1.txt
-    ├── prompt_v2.txt
-    ├── prompt_v3.txt
-    └── test-emails.json
-```
-
-Future task directories (Tasks 3–11 and the final project workspace) will be created when work on those tasks begins.
-
-## Setup
-
-### 1. Create/activate the shared virtual environment (Linux Fish shell)
-
-From the repository root:
-
-```fish
-python -m venv .venv
-source .venv/bin/activate.fish
-```
-
-If the shared `.venv` already exists, activate it with:
-
-```fish
-source .venv/bin/activate.fish
-```
-
-### 2. Install shared dependencies
-
-```fish
-python -m pip install -r requirements.txt
-```
-
-### 3. Configure environment variables
-
-Create a local `.env` file in the repository root (or copy from `.env.example`) and set the required values:
-
-```fish
-cp .env.example .env
-```
-
-Required variable:
-
-- `GROQ_API_KEY` – your Groq API key
-
-Notes:
-
-- `.env` is ignored by Git and must never be committed.
-- Do not expose API keys in code, screenshots, or documentation.
-
-## Running tasks
-
-Run task scripts from the repository root (recommended) with the shared virtual environment activated.
-
-### Task 1 – Python Setup & First LLM API Call
-
-```fish
-source .venv/bin/activate.fish
-python task1-py-setup-llm-call/main.py
-```
-
-Task 1 also keeps its own `requirements.txt` as part of the approved submission record.
-
-### Task 2 – Prompt Engineering (in progress)
-
-Task 2 materials are in `task2-prompt-engineering/` (`test-emails.json` and prompt versions). Model response JSON files should be generated from real runs (not fabricated).
-
-## Task status index
+## Task Progress
 
 | Task | Description | Status |
 |---|---|---|
-| 01 | Python Setup & First LLM API Call | Completed (submitted, 96/100) |
-| 02 | Prompt Engineering | In progress |
+| 01 | Python Setup & First LLM API Call | Completed |
+| 02 | Prompt Engineering | In Progress |
 | 03 | Agent Loop | Pending |
 | 04 | Tool Calling | Pending |
 | 05 | Public API Integration | Pending |
@@ -109,16 +26,81 @@ Task 2 materials are in `task2-prompt-engineering/` (`test-emails.json` and prom
 | 11 | Human-in-the-Loop & Guardrails | Pending |
 | 12–15 | Final Team Project | Pending |
 
-## Task 1 evidence
+---
 
-![Successful LLM API Response](screenshots/task1.png)
+## Task 01 – Python Setup & First LLM API Call
 
-## Final project (planned)
+**Objective:** Set up a Python environment and make an initial API call to a Large Language Model.
 
-**Project:** Internship Enquiry Assistant Agent
+**Implementation:**
+- Set up the Python environment and installed the required dependencies.
+- Configured Groq API access using the OpenAI-compatible Python client.
+- Used environment variables and a `.env` file to manage API credentials securely.
+- Implemented missing API key validation and exception handling.
+- Sent a chat completion request and displayed the model response.
 
-The final project workspace (backend, frontend, knowledge base, tests, and documentation) will be created when work on the final project begins.
+**Testing:** Successfully executed the Python script and received a response from the Groq-hosted LLM.
+
+**Result:** Completed and approved – 96/100.
+
+![Task 1 – Successful LLM Response](screenshots/task1.png)
+
+## Task 02 – Prompt Engineering
+
+**Objective:** Design system prompts, use few-shot examples, define structured output formats and compare three prompt versions for a business task.
+
+**Business Scenario:** Customer email classification.
+
+The task uses an email classification system that assigns incoming customer emails to one of five categories:
+
+- **Sales:** Product enquiries, pricing and purchase requests.
+- **Support:** Technical problems and account assistance.
+- **Billing:** Payments, invoices and refund-related issues.
+- **Complaint:** Customer dissatisfaction and service-related complaints.
+- **Other:** Enquiries that do not fit the above categories.
+
+**Implementation:**
+
+Three system prompt versions were designed and tested using the same dataset of five sample customer emails.
+
+1. **Prompt V1 – Basic Instructions:** Defines the classification role, available categories and asks the model to return a category with a short explanation.
+2. **Prompt V2 – Detailed Instructions:** Adds category definitions and classification rules to make category selection more consistent.
+3. **Prompt V3 – Few-shot Examples and JSON:** Includes example classifications and instructs the model to return only valid JSON containing `category` and `reason` fields.
+
+A Python script was developed to load the prompts and test dataset, send each email to the Groq API, and save the model responses separately for each prompt version.
+
+**Experiment Results:**
+
+| Prompt Version | Correct Classifications | Accuracy | Structured JSON |
+|---|---:|---:|---|
+| V1 – Basic | 5/5 | 100% | No |
+| V2 – Detailed | 5/5 | 100% | No |
+| V3 – Few-shot + JSON | 5/5 | 100% | Yes |
+
+**Conclusion:**
+
+All three prompt versions correctly classified the five test emails. V1 and V2 returned category explanations in text format, while V3 followed the requested JSON structure.
+
+V3 was selected as the best overall prompt because its few-shot examples provide classification guidance and its structured JSON output is more suitable for integration with automated systems. Although all versions achieved the same accuracy, V3 better satisfies the requirements of an agent-based application.
+
+**Result:** Implementation and testing completed. Final submission pending.
 
 ---
 
-*This repository is maintained as a record of learning and practical work throughout the internship.*
+## Final Team Project – Internship Enquiry Assistant Agent
+
+**Objective:** Develop an AI-powered assistant to handle internship-related enquiries.
+
+**Planned Features:**
+- LLM-powered enquiry handling.
+- At least two integrated tools.
+- Retrieval-based knowledge base.
+- Human handoff for enquiries requiring manual assistance.
+- Simple web interface.
+- Testing, deployment and final demonstration.
+
+The project will be developed collaboratively as part of the internship.
+
+---
+
+*This repository documents the practical implementation, testing and progress of the internship assignments.*

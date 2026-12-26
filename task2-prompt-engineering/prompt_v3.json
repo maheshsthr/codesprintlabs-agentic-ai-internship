@@ -1,0 +1,36 @@
+{
+    "prompt_version": "v3",
+    "model": "openai/gpt-oss-120b",
+    "results": [
+        {
+            "id": 1,
+            "subject": "Product pricing",
+            "expected_category": "Sales",
+            "model_response": "{\n  \"category\": \"Sales\",\n  \"reason\": \"The customer is requesting pricing information and a quotation for a purchase.\"\n}"
+        },
+        {
+            "id": 2,
+            "subject": "Login problem",
+            "expected_category": "Support",
+            "model_response": "{\n  \"category\": \"Support\",\n  \"reason\": \"The customer cannot log in and needs help with account access.\"\n}"
+        },
+        {
+            "id": 3,
+            "subject": "Duplicate payment",
+            "expected_category": "Billing",
+            "model_response": "{\n  \"category\": \"Billing\",\n  \"reason\": \"The customer reports being charged twice for the same order and requests a refund.\"\n}"
+        },
+        {
+            "id": 4,
+            "subject": "Poor delivery experience",
+            "expected_category": "Complaint",
+            "model_response": "{\n  \"category\": \"Complaint\",\n  \"reason\": \"The customer is dissatisfied with the delayed and damaged delivery.\"\n}"
+        },
+        {
+            "id": 5,
+            "subject": "Event partnership",
+            "expected_category": "Other",
+            "model_response": "{\n  \"category\": \"Other\",\n  \"reason\": \"The email is a sponsorship/partnership inquiry, not related to sales, support, billing, or a complaint.\"\n}"
+        }
+    ]
+}

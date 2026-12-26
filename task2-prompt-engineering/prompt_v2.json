@@ -1,0 +1,36 @@
+{
+    "prompt_version": "v2",
+    "model": "openai/gpt-oss-120b",
+    "results": [
+        {
+            "id": 1,
+            "subject": "Product pricing",
+            "expected_category": "Sales",
+            "model_response": "**Category:** Sales  \n**Explanation:** The email’s primary purpose is to inquire about product pricing, availability, and possible discounts for a purchase, which falls squarely under the Sales category."
+        },
+        {
+            "id": 2,
+            "subject": "Login problem",
+            "expected_category": "Support",
+            "model_response": "**Category:** Support  \n\n**Explanation:** The email’s primary purpose is to get help with a login/account issue, which falls under technical/account problems addressed by the Support category."
+        },
+        {
+            "id": 3,
+            "subject": "Duplicate payment",
+            "expected_category": "Billing",
+            "model_response": "**Category:** Billing  \n\n**Explanation:** The customer’s primary issue is being charged twice for the same order and requesting a refund, which falls under payment problems and duplicate charges—both listed under the Billing category."
+        },
+        {
+            "id": 4,
+            "subject": "Poor delivery experience",
+            "expected_category": "Complaint",
+            "model_response": "**Category:** Complaint  \n**Explanation:** The customer is expressing dissatisfaction with the service due to a late and damaged delivery, which fits the definition of a complaint."
+        },
+        {
+            "id": 5,
+            "subject": "Event partnership",
+            "expected_category": "Other",
+            "model_response": "**Category:** Other  \n\n**Explanation:** The email is a request for a partnership/sponsorship opportunity, which does not relate to sales, support, billing, or a complaint. It fits the “Other” category that includes partnerships and sponsorship enquiries."
+        }
+    ]
+}

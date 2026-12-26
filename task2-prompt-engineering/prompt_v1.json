@@ -1,0 +1,36 @@
+{
+    "prompt_version": "v1",
+    "model": "openai/gpt-oss-120b",
+    "results": [
+        {
+            "id": 1,
+            "subject": "Product pricing",
+            "expected_category": "Sales",
+            "model_response": "**Category:** Sales  \n\n**Explanation:** The email is a request for product pricing and discount information in order to make a purchase, which is a typical sales‑related inquiry."
+        },
+        {
+            "id": 2,
+            "subject": "Login problem",
+            "expected_category": "Support",
+            "model_response": "**Category:** Support  \n\n**Explanation:** The customer is experiencing a technical issue—unable to log in despite resetting the password—and is requesting assistance to resolve it. This is a typical support request rather than a sales, billing, complaint, or other inquiry."
+        },
+        {
+            "id": 3,
+            "subject": "Duplicate payment",
+            "expected_category": "Billing",
+            "model_response": "**Category:** Billing  \n\n**Explanation:** The customer reports being charged twice for the same order and requests a refund, which is a billing-related issue."
+        },
+        {
+            "id": 4,
+            "subject": "Poor delivery experience",
+            "expected_category": "Complaint",
+            "model_response": "**Category:** Complaint  \n\n**Explanation:** The email expresses dissatisfaction with the delivery service—late arrival and damaged package—and requests resolution, which fits the definition of a complaint."
+        },
+        {
+            "id": 5,
+            "subject": "Event partnership",
+            "expected_category": "Other",
+            "model_response": "**Category:** Other  \n\n**Explanation:** The email is a partnership/sponsorship inquiry about a college event, which doesn’t fit sales, support, billing, or a complaint. It is a general business outreach, so it belongs in the “Other” category."
+        }
+    ]
+}

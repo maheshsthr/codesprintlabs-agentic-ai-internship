@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "subject": "Product pricing",
+    "body": "Hello, I am interested in purchasing 20 units of your product. Could you share the pricing and available discounts?",
+    "expected_category": "Sales"
+  },
+  {
+    "id": 2,
+    "subject": "Login problem",
+    "body": "I cannot log in to my account. The website keeps showing an error even after resetting my password. Please help.",
+    "expected_category": "Support"
+  },
+  {
+    "id": 3,
+    "subject": "Duplicate payment",
+    "body": "I was charged twice for the same order. Please check the transaction and arrange a refund for the extra payment.",
+    "expected_category": "Billing"
+  },
+  {
+    "id": 4,
+    "subject": "Poor delivery experience",
+    "body": "My order arrived four days late, and the package was damaged. I am very disappointed with your service.",
+    "expected_category": "Complaint"
+  },
+  {
+    "id": 5,
+    "subject": "Event partnership",
+    "body": "Our college is organising a technical event. Would your company be interested in sponsoring it?",
+    "expected_category": "Other"
+  }
+]
