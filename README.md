@@ -77,6 +77,8 @@ A Python script was developed to load the prompts and test dataset, send each em
 | V2 – Detailed | 5/5 | 100% | No |
 | V3 – Few-shot + JSON | 5/5 | 100% | Yes |
 
+📄 **Submission Document:** [View Task 2 Prompt Engineering Report](task2-prompt-engineering/task2_prompt_engineering_submission.pdf)
+
 **Conclusion:**
 
 All three prompt versions correctly classified the five test emails. V1 and V2 returned category explanations in text format, while V3 followed the requested JSON structure.
