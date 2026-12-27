@@ -14,8 +14,8 @@ This repository contains my practical assignments and project work completed dur
 | Task | Description | Status |
 |---|---|---|
 | 01 | Python Setup & First LLM API Call | Completed |
-| 02 | Prompt Engineering | In Progress |
-| 03 | Agent Loop | Pending |
+| 02 | Prompt Engineering | Completed |
+| 03 | Agent Loop | Completed |
 | 04 | Tool Calling | Pending |
 | 05 | Public API Integration | Pending |
 | 06 | Memory | Pending |
@@ -40,8 +40,6 @@ This repository contains my practical assignments and project work completed dur
 - Sent a chat completion request and displayed the model response.
 
 **Testing:** Successfully executed the Python script and received a response from the Groq-hosted LLM.
-
-**Result:** Completed and approved – 96/100.
 
 ![Task 1 – Successful LLM Response](screenshots/task1.png)
 
@@ -85,10 +83,21 @@ All three prompt versions correctly classified the five test emails. V1 and V2 r
 
 V3 was selected as the best overall prompt because its few-shot examples provide classification guidance and its structured JSON output is more suitable for integration with automated systems. Although all versions achieved the same accuracy, V3 better satisfies the requirements of an agent-based application.
 
-**Result:** Implementation and testing completed. Final submission pending.
 
 ---
 
+## Task 3 – What Makes an Agent
+
+- Learned the Goal → Plan → Act → Observe agent loop.
+- Applied the concept to an employee leave-request workflow.
+- Created an agent workflow diagram and explanatory report.
+
+📄 **Submission Document:** [View Task 3 Report](task3-what-makes-an-agent/task3_what_makes_an_agent.pdf)
+
+### Agent loop Diagram
+![Task 3 Agent Loop](task3-what-makes-an-agent/task3_agent_loop_diagram.png)
+
+---
 ## Final Team Project – Internship Enquiry Assistant Agent
 
 **Objective:** Develop an AI-powered assistant to handle internship-related enquiries.
