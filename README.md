@@ -115,4 +115,3 @@ The project will be developed collaboratively as part of the internship.
 ---
 
 *This repository documents the practical implementation, testing and progress of the internship assignments.*
- 
