@@ -16,7 +16,7 @@ This repository contains my practical assignments and project work completed dur
 | 01 | Python Setup & First LLM API Call | Completed |
 | 02 | Prompt Engineering | Completed |
 | 03 | Agent Loop | Completed |
-| 04 | Tool Calling | Pending |
+| 04 | Tool Calling | Completed |
 | 05 | Public API Integration | Pending |
 | 06 | Memory | Pending |
 | 07 | Retrieval-Augmented Generation (RAG) | Pending |
@@ -86,18 +86,53 @@ V3 was selected as the best overall prompt because its few-shot examples provide
 
 ---
 
-## Task 3 – What Makes an Agent
+## Task 4 – Tool Calling
 
-- Learned the Goal → Plan → Act → Observe agent loop.
-- Applied the concept to an employee leave-request workflow.
-- Created an agent workflow diagram and explanatory report.
+### What I Learned
 
-📄 **Submission Document:** [View Task 3 Report](task3-what-makes-an-agent/task3_what_makes_an_agent.pdf)
+In this task, I learned how an AI model can use external Python functions to perform tasks instead of generating every answer by itself.
 
-### Agent loop Diagram
-![Task 3 Agent Loop](task3-what-makes-an-agent/task3_agent_loop_diagram.png)
+I understood that the AI model does not directly execute Python functions. It first decides which tool is required and sends a tool call with the necessary arguments. Our Python program executes that function and returns its result to the AI model. Finally, the AI model uses that result to generate a natural-language response.
 
+### What I Built
+
+I created a simple AI Tool Calling Assistant using Python and the Groq API.
+
+I provided the AI model with two Python tools:
+
+1. **Calculator:** Performs addition, subtraction, multiplication and division.
+2. **Date Lookup:** Returns the current date.
+
+The model decides which tool to use based on the user's question.
+
+### What I Understood
+
+- How to define Python functions as AI tools.
+- How to describe tools and their parameters to an LLM.
+- How the model selects an appropriate tool.
+- How Python executes the requested function.
+- How to return tool results to the AI model.
+- How to log tool names, arguments and results.
+
+### Test Results
+
+| Tool | Test | Result |
+|---|---|---|
+| Calculator | 250 ÷ 5 | 50.0 |
+| Date Lookup | Today's date | 30-12-2026 |
+
+### Files
+
+- [Python Implementation](task4-tool-calling/main.py)
+- [Tool Call Log](task4-tool-calling/tool_call_log.txt)
+
+### Execution Screenshot
+![Task 4 Tool Calling Execution](screenshots/task4-output.png)
+
+### Tool call log 
+![Task 4 Tool Calling Log](screenshots/task4-log.png)
 ---
+
 ## Final Team Project – Internship Enquiry Assistant Agent
 
 **Objective:** Develop an AI-powered assistant to handle internship-related enquiries.
