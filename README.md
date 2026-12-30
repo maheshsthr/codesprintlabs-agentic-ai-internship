@@ -11,12 +11,14 @@ This repository contains my practical assignments and project work completed dur
 
 ## Task Progress
 
+## Task Progress
+
 | Task | Description | Status |
 |---|---|---|
-| 01 | Python Setup & First LLM API Call | Completed |
-| 02 | Prompt Engineering | Completed |
-| 03 | Agent Loop | Completed |
-| 04 | Tool Calling | Completed |
+| [01](#task-01--python-setup--first-llm-api-call) | [Python Setup & First LLM API Call](#task-01--python-setup--first-llm-api-call) | Completed |
+| [02](#task-02--prompt-engineering) | [Prompt Engineering](#task-02--prompt-engineering) | Completed |
+| [03](#task-3--what-makes-an-agent) | [What Makes an Agent](#task-3--what-makes-an-agent) | Completed |
+| [04](#task-4--tool-calling) | [Tool Calling](#task-4--tool-calling) | Completed |
 | 05 | Public API Integration | Pending |
 | 06 | Memory | Pending |
 | 07 | Retrieval-Augmented Generation (RAG) | Pending |
@@ -85,7 +87,18 @@ V3 was selected as the best overall prompt because its few-shot examples provide
 
 
 ---
+## Task 3 – What Makes an Agent
 
+- Learned the Goal → Plan → Act → Observe agent loop.
+- Applied the concept to an employee leave-request workflow.
+- Created an agent workflow diagram and explanatory report.
+
+📄 **Submission Document:** [View Task 3 Report](task3-what-makes-an-agent/task3_what_makes_an_agent.pdf)
+
+### Agent loop Diagram
+![Task 3 Agent Loop](task3-what-makes-an-agent/task3_agent_loop_diagram.png)
+
+---
 ## Task 4 – Tool Calling
 
 ### What I Learned
