@@ -19,7 +19,7 @@ This repository contains my practical assignments and project work completed dur
 | [02](#task-02--prompt-engineering) | [Prompt Engineering](#task-02--prompt-engineering) | Completed |
 | [03](#task-3--what-makes-an-agent) | [What Makes an Agent](#task-3--what-makes-an-agent) | Completed |
 | [04](#task-4--tool-calling) | [Tool Calling](#task-4--tool-calling) | Completed |
-| 05 | Public API Integration | Pending |
+| [05](#task-5--working-with-apis) | [Working with APIs](#task-5--working-with-apis) | Completed |
 | 06 | Memory | Pending |
 | 07 | Retrieval-Augmented Generation (RAG) | Pending |
 | 08 | Agent Framework | Pending |
@@ -144,6 +144,42 @@ The model decides which tool to use based on the user's question.
 
 ### Tool call log 
 ![Task 4 Tool Calling Log](screenshots/task4-log.png)
+
+---
+## Task 5 – Working with APIs
+
+### What I Learned
+
+In this task, I learned how to connect an AI agent to a real public API. I used the GitHub REST API to get information about GitHub users.
+
+I also learned how to handle API errors, timeouts and invalid usernames so the program does not crash when something goes wrong.
+
+### What I Built
+
+I added a GitHub user lookup tool to my existing AI assistant. The assistant can now use three tools:
+
+- **Calculator:** Performs basic calculations.
+- **Date Lookup:** Gets today's date.
+- **GitHub User Lookup:** Gets a user's name, public repositories, followers, following and GitHub profile URL.
+
+The AI decides which tool to use based on the user's question.
+
+### What I Tested
+
+- Checked the public repositories of `octocat`.
+- Checked my own GitHub profile.
+- Tested an invalid GitHub username and handled the 404 response.
+- Tested a question with a missing username.
+- Checked that the calculator and date tools still work.
+
+### Screenshot
+
+![Task 5 GitHub API Output](screenshots/task5-github-api.png)
+
+### Files
+
+- [Main Python Code](task5-public-api-integration/main.py)
+- [Requirements](requirements.txt)
 ---
 
 ## Final Team Project – Internship Enquiry Assistant Agent
